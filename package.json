@@ -1,0 +1,25 @@
+{
+  "name": "nytheris",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "5.8",
+    "vite": "^6.4.6"
+  }
+}
