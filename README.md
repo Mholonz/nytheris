@@ -1,6 +1,6 @@
 # NYTHERIS
 **Every soul has a price.**  
-Prototipo v0.1.1 — gioco dark fantasy 2D single player per browser.
+Prototipo v0.1.2 — gioco dark fantasy 2D single player per browser.
 
 ## Giocare subito dopo la pubblicazione
 
@@ -63,11 +63,12 @@ Il cloud è implementato ma **non configurato né verificato contro un progetto 
 - `src/combat.ts`: motore di combattimento indipendente dall'interfaccia.
 - `src/save.ts`: profilo, spedizioni, progressione persistente.
 - `src/world.ts`: mondo pixel art e input in Phaser.
+- `src/world-art.ts`: pixel art originale, terreno, scenari, portali e sprite animati.
 - `src/main.ts` e `src/style.css`: interfaccia.
 - `public/assets/cards/`: illustrazioni WebP AI-generate originali.
 - `tests/`: test automatici.
 - `supabase/schema.sql`: schema database e policy di sicurezza.
-- `docs/`: build statica v0.1.1.
+- `docs/`: build statica v0.1.2.
 
 ## Origine grafica
 
