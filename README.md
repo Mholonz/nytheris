@@ -1,6 +1,6 @@
 # NYTHERIS
 **Every soul has a price.**  
-Prototipo v0.1.0 — gioco dark fantasy 2D single player per browser.
+Prototipo v0.1.1 — gioco dark fantasy 2D single player per browser.
 
 ## Giocare subito dopo la pubblicazione
 
@@ -29,6 +29,7 @@ Per eseguire i test: `npm test`. Per giocare dalla cartella compilata, usa un se
 ## Regole prototipo
 
 - Dal rifugio, esplora con WASD, frecce o clic. Raggiungi il varco e premi E, oppure usa il pulsante nel pannello missione.
+- Nel villaggio le palizzate, le case e l’altare delimitano le zone percorribili. I clic sul terreno aggirano gli ostacoli; il costo di evocazione è visibile direttamente sulle carte, anche sul campo.
 - Seleziona 20 carte dal deposito. A ogni combattimento hai anche 10 carte sacrificali, 5 carte iniziali in mano e una pesca per turno. I mazzi sono finiti.
 - Cinque corsie, 20 HP giocatore, attacchi automatici a fine turno.
 - Sangue: seleziona esattamente il numero di alleati da sacrificare. Ossa: morte alleati. Anime: morte nemici. Ossa/anime durano per il singolo combattimento.
@@ -38,7 +39,7 @@ Per eseguire i test: `npm test`. Per giocare dalla cartella compilata, usa un se
 - Spedizione: 2 incontri normali in ordine casuale e 1 boss; puoi rientrare dopo ogni vittoria. In caso di morte, perdi le carte portate in spedizione e il bottino; il deposito resta al sicuro. Puoi recuperare un mazzo iniziale gratuito se non possiedi 20 carte.
 - I danni delle creature non persistono tra battaglie. Per ora il personaggio recupera tutti gli HP all'inizio di ogni incontro.
 - Il prototipo comprende dodici definizioni originali di creature e illustrazioni, comprese le offerte e il boss ottenibile come ricompensa. Non comprende ancora magie/equipaggiamenti, NPC dialoganti, storia completa o dungeon complessi.
-- La mappa usa Phaser 3, con grafica pixel art procedurale, scenari attraversabili e movimenti in tempo reale. I combattimenti e le interfacce usano TypeScript e DOM/CSS per rendere leggibile ogni carta.
+- La mappa usa Phaser 3, con grafica pixel art procedurale, villaggio recintato con collisioni, percorsi automatici e movimenti in tempo reale. I combattimenti e le interfacce usano TypeScript e DOM/CSS per rendere leggibile ogni carta.
 
 ## Salvataggi ibridi
 
@@ -66,7 +67,7 @@ Il cloud è implementato ma **non configurato né verificato contro un progetto 
 - `public/assets/cards/`: illustrazioni WebP AI-generate originali.
 - `tests/`: test automatici.
 - `supabase/schema.sql`: schema database e policy di sicurezza.
-- `docs/`: build statica v0.1.0.
+- `docs/`: build statica v0.1.1.
 
 ## Origine grafica
 
